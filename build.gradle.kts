@@ -23,7 +23,9 @@ dependencies {
     implementation("io.quarkiverse.langchain4j:quarkus-langchain4j-easy-rag")
     implementation("io.quarkus:quarkus-arc")
     implementation("io.quarkus:quarkus-hibernate-orm")
+    implementation("io.quarkus:quarkus-oidc")
     testImplementation("io.quarkus:quarkus-junit")
+    testImplementation("io.quarkus:quarkus-jdbc-h2")
     testImplementation("io.rest-assured:rest-assured")
 }
 

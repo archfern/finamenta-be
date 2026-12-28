@@ -98,6 +98,15 @@ Add it to a Rest endpoint:
 ```
 
 In a more complete example, you would have a web interface and use websockets that would provide more interactive experience, see [ChatBot Easy RAG Sample](https://github.com/quarkiverse/quarkus-langchain4j/tree/main/samples/chatbot-easy-rag) for such an example.
+
+### Amazon Cognito JWT authorization
+
+Set `COGNITO_ISSUER_URL` to the Cognito user-pool issuer, for example
+`https://cognito-idp.eu-west-1.amazonaws.com/eu-west-1_example`.
+Quarkus validates bearer access tokens using Cognito's OIDC discovery and
+signing keys. Cognito `cognito:groups` values are exposed as Quarkus roles, so
+endpoints can use `@Authenticated` or `@RolesAllowed("group-name")`.
+
 ### REST
 
 Easily start your REST Web Services
